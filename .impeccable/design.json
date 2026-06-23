@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-20T18:06:00.000Z",
+  "title": "Design System: SUNNIX",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Verde Tecnología Sobrio",
+        "canonical": "#19C37D",
+        "tonalRamp": ["#0A5E3D", "#0F7A4F", "#149661", "#19C37D", "#2ED991", "#4FE3A5", "#7EEDBC", "#B3F5D7"]
+      },
+      "body-bg": {
+        "role": "neutral",
+        "displayName": "Body BG",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#E2E8F0", "#F1F5F9", "#F8FAFC", "#FCFCFD", "#FEFEFE", "#FFFFFF", "#FFFFFF", "#FFFFFF"]
+      },
+      "text-dark": {
+        "role": "neutral",
+        "displayName": "Text Dark",
+        "canonical": "#0F172A",
+        "tonalRamp": ["#020617", "#0F172A", "#1E293B", "#334155", "#475569", "#64748B", "#94A3B8", "#CBD5E1"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headlines y títulos de sección grandes."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección estándar."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de cards, nombres de servicios, encabezados de accordion."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Párrafos, descripciones, contenido general."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Badges, CTAs, botones, metadata."
+      }
+    },
+    "shadows": [
+      { "name": "btn-glow", "value": "0 4px 14px rgba(25,195,125,0.4)", "purpose": "Glow en hover de botones primarios." },
+      { "name": "card-hover", "value": "0 20px 25px -5px rgba(25,195,125,0.08), 0 8px 10px -6px rgba(25,195,125,0.08)", "purpose": "Elevación de cards en hover." },
+      { "name": "card-rest", "value": "0 10px 30px rgba(0,0,0,0.015), 0 1px 3px rgba(0,0,0,0.01)", "purpose": "Sombra mínima en cards en reposo." }
+    ],
+    "motion": [
+      { "name": "ease-smooth", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default easing para transiciones de estado." },
+      { "name": "ease-bounce", "value": "cubic-bezier(0.34, 1.56, 0.64, 1)", "purpose": "Easing con rebote para hover de cards y botones." },
+      { "name": "duration-fast", "value": "0.2s", "purpose": "Transiciones rápidas (color, background)." },
+      { "name": "duration-smooth", "value": "0.4s", "purpose": "Transiciones estándar." }
+    ],
+    "breakpoints": [
+      { "name": "desktop", "value": "1200px" },
+      { "name": "tablet", "value": "992px" },
+      { "name": "mobile", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "CTA principal. Usado en hero, formularios y banners de conversión.",
+      "html": "<button class=\"ds-btn-primary\">Agendar Diagnóstico</button>",
+      "css": ".ds-btn-primary { background: #19C37D; color: #fff; font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.03em; padding: 16px 32px; border: none; border-radius: 9999px; cursor: pointer; transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease; } .ds-btn-primary:hover { background: #14A86D; box-shadow: 0 4px 14px rgba(25,195,125,0.4); transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid #19C37D; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outline CTA para acciones secundarias.",
+      "html": "<button class=\"ds-btn-secondary\">Ver Servicios</button>",
+      "css": ".ds-btn-secondary { background: transparent; color: #19C37D; font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 500; letter-spacing: 0.03em; padding: 16px 32px; border: 2px solid #19C37D; border-radius: 9999px; cursor: pointer; transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease; } .ds-btn-secondary:hover { background: #19C37D; color: #fff; transform: translateY(-2px); } .ds-btn-secondary:focus-visible { outline: 2px solid #19C37D; outline-offset: 2px; }"
+    },
+    {
+      "name": "Link Button",
+      "kind": "button",
+      "refersTo": "button-link",
+      "description": "Text link con flecha para CTAs dentro de cards.",
+      "html": "<a class=\"ds-btn-link\" href=\"#\">Ver más →</a>",
+      "css": ".ds-btn-link { font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 500; color: #0F172A; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: color 0.2s ease, gap 0.2s ease; } .ds-btn-link:hover { color: #19C37D; gap: 12px; }"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "card-service",
+      "description": "Card para listado de servicios. Elevación en hover.",
+      "html": "<div class=\"ds-card-service\"><div class=\"ds-card-service-icon\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"white\" stroke-width=\"2\"><path d=\"M12 2L2 7l10 5 10-5-10-5z\"/><path d=\"M2 17l10 5 10-5\"/><path d=\"M2 12l10 5 10-5\"/></svg></div><h3 class=\"ds-card-service-title\">Servicio</h3><p class=\"ds-card-service-desc\">Descripción breve del servicio.</p><a class=\"ds-btn-link\" href=\"#\">Ver más →</a></div>",
+      "css": ".ds-card-service { background: #fff; border: 1px solid #E2E8F0; border-radius: 24px; padding: 45px 35px 35px; transition: transform 0.5s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.4s cubic-bezier(0.16,1,0.3,1), border-color 0.4s cubic-bezier(0.16,1,0.3,1); } .ds-card-service:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgba(25,195,125,0.08), 0 8px 10px -6px rgba(25,195,125,0.08); border-color: rgba(25,195,125,0.3); } .ds-card-service-icon { width: 56px; height: 56px; background: #19C37D; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px; transition: transform 0.5s cubic-bezier(0.34,1.56,0.64,1); } .ds-card-service:hover .ds-card-service-icon { transform: scale(1.05); } .ds-card-service-title { font-family: 'Inter Tight', sans-serif; font-size: 1.58rem; font-weight: 600; line-height: 1.3; color: #0F172A; margin: 0 0 12px; } .ds-card-service-desc { font-family: 'Inter', sans-serif; font-size: 0.95rem; line-height: 1.6; color: #64748B; margin: 0 0 20px; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Campo de texto estándar para formularios.",
+      "html": "<div><input class=\"ds-input\" type=\"text\" placeholder=\"Nombre\"></div>",
+      "css": ".ds-input { font-family: 'Inter', sans-serif; font-size: 0.95rem; color: #0F172A; background: #fff; border: 1px solid #E2E8F0; border-radius: 16px; padding: 16px; width: 100%; box-sizing: border-box; outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease; } .ds-input:focus { border-color: #19C37D; box-shadow: 0 0 0 3px rgba(25,195,125,0.15); } .ds-input::placeholder { color: #94A3B8; } .ds-input.error { border-color: #EF4444; }"
+    },
+    {
+      "name": "Navigation Link",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Link de navegación principal con underline animation.",
+      "html": "<nav><a class=\"ds-nav-link active\" href=\"#\">Inicio</a><a class=\"ds-nav-link\" href=\"#\">Servicios</a><a class=\"ds-nav-link\" href=\"#\">Contacto</a></nav>",
+      "css": ".ds-nav-link { font-family: 'Inter', sans-serif; font-size: 0.95rem; font-weight: 500; color: #64748B; text-decoration: none; padding: 8px 0; position: relative; transition: color 0.2s ease; } .ds-nav-link::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: #19C37D; transition: width 0.2s ease; } .ds-nav-link:hover, .ds-nav-link.active { color: #0F172A; } .ds-nav-link:hover::after, .ds-nav-link.active::after { width: 100%; }"
+    },
+    {
+      "name": "Accordion Item",
+      "kind": "custom",
+      "refersTo": "accordion-item",
+      "description": "Item de accordion expandible con animación de cross a X.",
+      "html": "<div class=\"ds-accordion-item\"><button class=\"ds-accordion-header\"><span class=\"ds-accordion-title\">¿Cómo funciona?</span><span class=\"ds-accordion-icon\"></span></button><div class=\"ds-accordion-content\"><div class=\"ds-accordion-content-inner\">Respuesta aquí.</div></div></div>",
+      "css": ".ds-accordion-item { border-bottom: 1px solid #E2E8F0; } .ds-accordion-header { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 24px 0; background: none; border: none; cursor: pointer; font: inherit; text-align: left; } .ds-accordion-title { font-family: 'Inter Tight', sans-serif; font-size: 1.15rem; font-weight: 600; color: #0F172A; transition: color 0.2s ease; } .ds-accordion-item.active .ds-accordion-title { color: #19C37D; } .ds-accordion-icon { position: relative; width: 16px; height: 16px; flex-shrink: 0; } .ds-accordion-icon::before, .ds-accordion-icon::after { content: ''; position: absolute; background: #0F172A; border-radius: 1px; transition: transform 0.3s ease; } .ds-accordion-icon::before { width: 100%; height: 2px; top: 50%; transform: translateY(-50%); } .ds-accordion-icon::after { width: 2px; height: 100%; left: 50%; transform: translateX(-50%); } .ds-accordion-item.active .ds-accordion-icon::before { transform: translateY(-50%) rotate(180deg); } .ds-accordion-item.active .ds-accordion-icon::after { transform: translateX(-50%) rotate(90deg); } .ds-accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; } .ds-accordion-item.active .ds-accordion-content { max-height: 300px; } .ds-accordion-content-inner { font-family: 'Inter', sans-serif; font-size: 0.95rem; line-height: 1.6; color: #64748B; padding-bottom: 24px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El Laboratorio Digital",
+    "overview": "SUNNIX comunica soluciones digitales e IT para empresas de servicios B2B con un enfoque profesional, con carácter y moderno. El sistema visual es limpio y preciso, cada elemento está donde debe estar y nada compite por atención innecesariamente. El verde tecnología #19C37D funciona como acento quirúrgico: aparece en CTAs, hover states y detalles clave, pero no inunda la interfaz.\n\nEste sistema rechaza explícitamente la estética recargada de software factory tradicional (oscuridad, gradients, iconografía excesiva) y el corporativismo IT genérico (fondos oscuros con stock imagery). En su lugar, apuesta por claridad visual, confianza profesional y una ejecución moderna pero sobria.",
+    "keyCharacteristics": [
+      "Clean y preciso — cada píxel tiene un propósito",
+      "Carácter sin estridencia — el verde acento aparece en el momento justo",
+      "Moderno pero profesional — no experimental, no frágil",
+      "Blanco como canvas dominante con secciones alternas sutiles",
+      "Cards con bordes suaves (24px radius) y elevación sutil en hover"
+    ],
+    "rules": [
+      { "name": "La Regla del Acento Quirúrgico", "body": "El verde aparece en ≤10% de cualquier pantalla. Su función es guiar la atención a acciones clave, no decorar el fondo.", "section": "colors" },
+      { "name": "La Regla del Inter Tight", "body": "Inter Tight se usa exclusivamente para títulos. Nunca como body o labels.", "section": "typography" },
+      { "name": "La Regla Plano-por-Defecto", "body": "Las superficies son planas en reposo. Las sombras aparecen solo como respuesta a estado (hover, focus).", "section": "elevation" }
+    ],
+    "dos": [
+      "Usar el verde #19C37D como acento quirúrgico en CTAs y hover states.",
+      "Mantener fondos blancos (#FFFFFF) como canvas dominante.",
+      "Usar section-bg-light (#F8FAFC) para romper el ritmo entre secciones.",
+      "Usar Inter Tight exclusivamente para títulos e Inter para body.",
+      "Usar pill-radius (9999px) en botones y radius-lg (24px) en cards.",
+      "Mantener las cards planas en reposo con elevación solo en hover.",
+      "Priorizar claridad y espacio negativo sobre decoración innecesaria.",
+      "Mantener una jerarquía tipográfica contrastante como mecanismo principal de claridad."
+    ],
+    "donts": [
+      "Usar el verde como fondo de sección o superficie. Solo como acento interactivo o decorativo puntual.",
+      "Agregar sombras decorativas estáticas a las cards. Solo en hover.",
+      "Usar gradients, glassmorphism, blobs, neón o fondos recargados.",
+      "Imitar el estilo de software factory clásico: dark themes con iconografía excesiva, múltiples CTAs compitiendo, bloques de texto densos.",
+      "Caer en corporate IT genérico: fondos oscuros con gradients, stock photography, iconos cartoon.",
+      "Usar frases grandilocuentes de agencia creativa. El diseño debe ser profesional y directo.",
+      "Usar Inter Tight para body text o labels. Su rol exclusivo es titulado.",
+      "Sobrecargar el hero con múltiples elementos. Claridad sobre cantidad."
+    ]
+  }
+}

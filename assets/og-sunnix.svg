@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="200" cy="315" r="180" fill="rgba(25,195,125,0.03)"/>
+  <circle cx="1000" cy="200" r="250" fill="rgba(25,195,125,0.02)"/>
+  <text x="600" y="210" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="120" font-weight="700" fill="#FFFFFF">SUNNIX</text>
+  <text x="600" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#19C37D">El Laboratorio Digital</text>
+  <rect x="540" y="345" width="120" height="4" rx="2" fill="#19C37D"/>
+  <text x="600" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" fill="#94A3B8">Web + CRM · Automatización · IA</text>
+  <text x="600" y="530" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" fill="#64748B">Soluciones digitales para empresas de servicios B2B</text>
+</svg>
