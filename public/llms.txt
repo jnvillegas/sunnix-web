@@ -1,0 +1,31 @@
+# Sunnix Software
+
+> Software de gestión empresarial, integraciones vía API y desarrollo a medida desde Tucumán, Argentina, para empresas en Argentina y España.
+
+## Resumen
+Sunnix Software diseña, implementa y mantiene plataformas modulares para empresas: ERP, Tesorería, Facturación Electrónica homologada con ARCA (ex AFIP), RRHH con integración biométrica, CRM, Business Intelligence, Inteligencia Artificial aplicada y desarrollo web / e-commerce a medida.
+
+## Módulos y Soluciones
+- [Sunnix ERP](https://sunnixsoft.com/soluciones/sunnix-erp): Gestión integral de compras, stock multi-depósito, ventas, cuentas corrientes y tesorería.
+- [Sunnix eFact (ARCA)](https://sunnixsoft.com/soluciones/sunnix-efact): Facturación electrónica homologada con ARCA (facturas A, B, C, notas de crédito y débito, CAE y envío automático).
+- [Sunnix RRHH](https://sunnixsoft.com/soluciones/sunnix-rrhh): Legajos digitales, ausencias, turnos y sincronización directa con relojes biométricos Hikvision vía API.
+- [Sunnix CRM](https://sunnixsoft.com/soluciones/sunnix-crm): Pipeline comercial, seguimiento de oportunidades y clientes.
+- [Sunnix BI](https://sunnixsoft.com/soluciones/sunnix-bi): Tableros ejecutivos y KPIs operativos en tiempo real.
+- [Sunnix AI](https://sunnixsoft.com/soluciones/sunnix-ai): Automatización de flujos y procesos empresariales con inteligencia artificial.
+- [Sunnix Web](https://sunnixsoft.com/soluciones/sunnix-web): Sitios institucionales, portales y e-commerce a medida conectados al ERP.
+
+## Integraciones y Casos en Producción
+- **SmartSeguridad (Argentina)**: Sunnix Tesorería + Facturación ARCA + sincronización vía API con Banco Santander + Sunnix RRHH conectado a relojes biométricos Hikvision.
+- **Kansas Burger (España)**: Desarrollo de e-commerce y canal digital a medida.
+- **Mad Padel Club (Tucumán, Argentina)**: Sitio web institucional y difusión de torneos.
+
+## Recursos y Blog
+- [Blog de Sunnix Software](https://sunnixsoft.com/blog)
+- [Documentación extendida para LLMs](https://sunnixsoft.com/llms-full.txt)
+
+## Contacto Oficial
+- Web: https://sunnixsoft.com
+- Email: hola@sunnixsoft.com
+- Teléfono / WhatsApp: +54 381 304-5007
+- Ubicación: Tucumán, Argentina (operación en Argentina y España)
+- Instagram: https://www.instagram.com/sunnixsoft/

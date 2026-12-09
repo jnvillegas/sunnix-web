@@ -1,0 +1,960 @@
+@import "tailwindcss";
+@source "../**";
+
+@theme {
+  --color-background-main: #F8FAFC;
+  --color-mint-soft: #F0FDF9;
+  --color-ice-soft: #F0F9FF;
+  --color-obsidian: #071318;
+  --color-obsidian-surface: #0B1920;
+  --color-obsidian-border: #16303B;
+  --color-brand-emerald: #10B981;
+  --color-brand-emerald-dark: #059669;
+  --color-brand-green: #32BB51;
+  --color-brand-teal: #14B8A6;
+  --color-brand-blue: #0284C7;
+  --color-brand-sky: #0EA5E9;
+  --color-text-main: #0F172A;
+  --color-text-secondary: #64748B;
+  --color-border-subtle: #E2E8F0;
+  --font-sans: var(--font-inter), var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --background: #F8FAFC;
+  --foreground: #0F172A;
+  --color-brand-emerald: #10B981;
+  --color-brand-emerald-dark: #059669;
+  --color-brand-green: #32BB51;
+  --color-brand-teal: #14B8A6;
+  --color-brand-blue: #0284C7;
+  --color-brand-sky: #0EA5E9;
+  --color-mint-soft: #F0FDF9;
+  --color-ice-soft: #F0F9FF;
+  --color-obsidian: #071318;
+  --color-obsidian-surface: #0B1920;
+  --color-obsidian-border: #16303B;
+}
+
+/* Sunnix Brand Text Gradient */
+.sunnix-text-gradient {
+  background: linear-gradient(135deg, #32BB51 0%, #10B981 45%, #0284C7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Glassmorphism & Card utilities */
+.glass-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  border-radius: 1.5rem;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+}
+
+.dark-card {
+  background-color: #071318;
+  color: #ffffff;
+  border-radius: 1.5rem;
+  border: 1px solid #16303B;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* Unified Buttons */
+.btn-primary {
+  background-color: #1E7B75;
+  color: #ffffff;
+  font-weight: 500;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-primary:hover {
+  background-color: #17635E;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #0F172A;
+  border: 1px solid #E2E8F0;
+  font-weight: 500;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-secondary:hover {
+  background-color: #F8FAFC;
+  border-color: #CBD5E1;
+  transform: translateY(-1px);
+}
+
+/* Ambient & glow effects */
+.radial-hero-glow {
+  background: radial-gradient(circle 700px at 50% 0%, rgba(16, 185, 129, 0.12), rgba(2, 132, 199, 0.04), transparent 70%);
+}
+
+.radial-footer-glow {
+  background: radial-gradient(circle 600px at 50% 0%, rgba(16, 185, 129, 0.18), transparent 75%);
+}
+
+/* ==========================================================================
+   VamTam AIFusionX Core Architectural Design Tokens & Shape Utilities
+   ========================================================================== */
+
+:root {
+  --vamtam-body-bg: #E6F7F2;
+  --vamtam-primary: #10B981;
+  --vamtam-primary-rgb: 16, 185, 129;
+  --vamtam-border-subtle: rgba(16, 185, 129, 0.16);
+  --vamtam-border-active: rgba(16, 185, 129, 0.35);
+  --c-light: #ffffff;
+  --c-dark: #000000;
+  --glass-reflex-dark: 2;
+  --glass-reflex-light: 2;
+}
+
+/* 1. Liquid Glass Multi-Layer Light Refraction ("Border Distortion") */
+.vamtam-border-distortion {
+  border: none !important;
+  box-shadow:
+    inset 0 0 0 2px color-mix(in srgb, var(--c-light) calc(var(--glass-reflex-light) * 10%), transparent),
+    inset 2px 1px 0px -1px color-mix(in srgb, var(--c-light) calc(var(--glass-reflex-light) * 90%), transparent),
+    inset -1.5px -1px 0px -1px color-mix(in srgb, var(--c-light) calc(var(--glass-reflex-light) * 80%), transparent),
+    inset -2px -6px 1px -5px color-mix(in srgb, var(--c-light) calc(var(--glass-reflex-light) * 60%), transparent),
+    inset -1px 2px 3px -1px color-mix(in srgb, var(--c-dark) calc(var(--glass-reflex-dark) * 20%), transparent),
+    inset 0px -4px 1px -2px color-mix(in srgb, var(--c-dark) calc(var(--glass-reflex-dark) * 10%), transparent),
+    0px 3px 6px 0px color-mix(in srgb, var(--c-dark) calc(var(--glass-reflex-dark) * 8%), transparent) !important;
+}
+
+.vamtam-liquid-glass {
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+/* 2. Signature Clip-Path Variations */
+/* Top & Bottom-Left Cutout (VamTam native clip-path matching live site) */
+.vamtam-cp-top-bot-left,
+.shape-cut-top-bot-left {
+  -webkit-clip-path: polygon(
+    0.132812px 0px, 0.132812px 0px, 0.61064843px 2.55056851px, 1.58741478px 6.30721088px, 3.21633588px 10.92261537px, 5.65063651px 16.04947024px, 9.0435415px 21.34046375px, 13.54827565px 26.44828416px, 19.31806376px 31.02561973px, 26.50613066px 34.72515872px, 35.26570113px 37.19958939px, 45.75px 38.1016px, 
+    197.25px 38.1016px, 197.25px 38.1016px, 198.02325px 38.1234093px, 200.196px 38.2760624px, 203.54775px 38.6903971px, 207.858px 39.4972512px, 212.90625px 40.8274625px, 218.472px 42.8118688px, 224.33475px 45.5813079px, 230.274px 49.2666176px, 236.06925px 53.9986357px, 241.5px 59.9082px, 
+    241.5px 59.9082px, 242.06175px 60.4691575px, 243.654px 62.049764px, 246.13725px 64.4966205px, 249.372px 67.656328px, 253.21875px 71.3754875px, 257.538px 75.5007px, 262.19025px 79.8785665px, 267.036px 84.355688px, 271.93575px 88.7786655px, 276.75px 92.9941px, 
+    276.75px 92.9941px, 281.167501px 95.9212029px, 285.570008px 98.1588512px, 289.957527px 99.7968643px, 294.330064px 100.9250616px, 298.687625px 101.6332625px, 303.030216px 102.0112864px, 307.357843px 102.1489527px, 311.670512px 102.1360808px, 315.968229px 102.0624901px, 320.251px 102.018px, 
+    calc(100% - 0.232px) 102.018px, calc(100% - 0.232px) calc(100% - 0.982px), 
+    320.251px calc(100% - 0.982px), 320.251px calc(100% - 0.982px), 315.968473px calc(100% - 0.93751px), 311.670904px calc(100% - 0.86392px), 307.358311px calc(100% - 0.85105px), 303.030712px calc(100% - 0.98872px), 298.688125px calc(100% - 1.36675px), 294.330568px calc(100% - 2.07496px), 289.958059px calc(100% - 3.20317px), 285.570616px calc(100% - 4.8412px), 281.168257px calc(100% - 7.07887px), 276.751px calc(100% - 10.006px), 
+    276.751px calc(100% - 10.006px), 271.947901px calc(100% - 14.211477px), 267.059368px calc(100% - 18.623936px), 262.223947px calc(100% - 23.091019px), 257.580184px calc(100% - 27.460368px), 253.266625px calc(100% - 31.579625px), 249.421816px calc(100% - 35.296432px), 246.184303px calc(100% - 38.458431px), 243.692632px calc(100% - 40.913264px), 242.085349px calc(100% - 42.508573px), 241.501px calc(100% - 43.092px), 
+    241.501px calc(100% - 43.092px), 236.070222px calc(100% - 49.001426px), 230.274896px calc(100% - 53.733328px), 224.335534px calc(100% - 57.418542px), 218.472648px calc(100% - 60.187904px), 212.90675px calc(100% - 62.17225px), 207.858352px calc(100% - 63.502416px), 203.547966px calc(100% - 64.309238px), 200.196104px calc(100% - 64.723552px), 198.023278px calc(100% - 64.876194px), 197.25px calc(100% - 64.898px), 
+    45.75px calc(100% - 64.898px), 45.75px calc(100% - 64.898px), 34.26303159px calc(100% - 65.993099px), 24.86404992px calc(100% - 68.964992px), 17.34605733px calc(100% - 73.344473px), 11.50205616px calc(100% - 78.662336px), 7.12504875px calc(100% - 84.449375px), 4.00803744px calc(100% - 90.236384px), 1.94402457px calc(100% - 95.554157px), 0.72601248px calc(100% - 99.933488px), 0.14700351px calc(100% - 102.905171px), 1.38671763E-31px calc(100% - 104px), 0px 0px, 0.132812px 0px
+  );
+  clip-path: polygon(
+    0.132812px 0px, 0.132812px 0px, 0.61064843px 2.55056851px, 1.58741478px 6.30721088px, 3.21633588px 10.92261537px, 5.65063651px 16.04947024px, 9.0435415px 21.34046375px, 13.54827565px 26.44828416px, 19.31806376px 31.02561973px, 26.50613066px 34.72515872px, 35.26570113px 37.19958939px, 45.75px 38.1016px, 
+    197.25px 38.1016px, 197.25px 38.1016px, 198.02325px 38.1234093px, 200.196px 38.2760624px, 203.54775px 38.6903971px, 207.858px 39.4972512px, 212.90625px 40.8274625px, 218.472px 42.8118688px, 224.33475px 45.5813079px, 230.274px 49.2666176px, 236.06925px 53.9986357px, 241.5px 59.9082px, 
+    241.5px 59.9082px, 242.06175px 60.4691575px, 243.654px 62.049764px, 246.13725px 64.4966205px, 249.372px 67.656328px, 253.21875px 71.3754875px, 257.538px 75.5007px, 262.19025px 79.8785665px, 267.036px 84.355688px, 271.93575px 88.7786655px, 276.75px 92.9941px, 
+    276.75px 92.9941px, 281.167501px 95.9212029px, 285.570008px 98.1588512px, 289.957527px 99.7968643px, 294.330064px 100.9250616px, 298.687625px 101.6332625px, 303.030216px 102.0112864px, 307.357843px 102.1489527px, 311.670512px 102.1360808px, 315.968229px 102.0624901px, 320.251px 102.018px, 
+    calc(100% - 0.232px) 102.018px, calc(100% - 0.232px) calc(100% - 0.982px), 
+    320.251px calc(100% - 0.982px), 320.251px calc(100% - 0.982px), 315.968473px calc(100% - 0.93751px), 311.670904px calc(100% - 0.86392px), 307.358311px calc(100% - 0.85105px), 303.030712px calc(100% - 0.98872px), 298.688125px calc(100% - 1.36675px), 294.330568px calc(100% - 2.07496px), 289.958059px calc(100% - 3.20317px), 285.570616px calc(100% - 4.8412px), 281.168257px calc(100% - 7.07887px), 276.751px calc(100% - 10.006px), 
+    276.751px calc(100% - 10.006px), 271.947901px calc(100% - 14.211477px), 267.059368px calc(100% - 18.623936px), 262.223947px calc(100% - 23.091019px), 257.580184px calc(100% - 27.460368px), 253.266625px calc(100% - 31.579625px), 249.421816px calc(100% - 35.296432px), 246.184303px calc(100% - 38.458431px), 243.692632px calc(100% - 40.913264px), 242.085349px calc(100% - 42.508573px), 241.501px calc(100% - 43.092px), 
+    241.501px calc(100% - 43.092px), 236.070222px calc(100% - 49.001426px), 230.274896px calc(100% - 53.733328px), 224.335534px calc(100% - 57.418542px), 218.472648px calc(100% - 60.187904px), 212.90675px calc(100% - 62.17225px), 207.858352px calc(100% - 63.502416px), 203.547966px calc(100% - 64.309238px), 200.196104px calc(100% - 64.723552px), 198.023278px calc(100% - 64.876194px), 197.25px calc(100% - 64.898px), 
+    45.75px calc(100% - 64.898px), 45.75px calc(100% - 64.898px), 34.26303159px calc(100% - 65.993099px), 24.86404992px calc(100% - 68.964992px), 17.34605733px calc(100% - 73.344473px), 11.50205616px calc(100% - 78.662336px), 7.12504875px calc(100% - 84.449375px), 4.00803744px calc(100% - 90.236384px), 1.94402457px calc(100% - 95.554157px), 0.72601248px calc(100% - 99.933488px), 0.14700351px calc(100% - 102.905171px), 1.38671763E-31px calc(100% - 104px), 0px 0px, 0.132812px 0px
+  );
+}
+
+/* Bottom-Left Smooth Cutout */
+.shape-cut-bot-left,
+.vamtam-hero-bottom-cut {
+  -webkit-clip-path: polygon(
+    0% 0%, 100% 0%, 100% 100%,
+    320.251px calc(100% - 0.982px), 320.251px calc(100% - 0.982px), 315.968473px calc(100% - 0.93751px), 311.670904px calc(100% - 0.86392px), 307.358311px calc(100% - 0.85105px), 303.030712px calc(100% - 0.98872px), 298.688125px calc(100% - 1.36675px), 294.330568px calc(100% - 2.07496px), 289.958059px calc(100% - 3.20317px), 285.570616px calc(100% - 4.8412px), 281.168257px calc(100% - 7.07887px), 276.751px calc(100% - 10.006px), 
+    276.751px calc(100% - 10.006px), 271.947901px calc(100% - 14.211477px), 267.059368px calc(100% - 18.623936px), 262.223947px calc(100% - 23.091019px), 257.580184px calc(100% - 27.460368px), 253.266625px calc(100% - 31.579625px), 249.421816px calc(100% - 35.296432px), 246.184303px calc(100% - 38.458431px), 243.692632px calc(100% - 40.913264px), 242.085349px calc(100% - 42.508573px), 241.501px calc(100% - 43.092px), 
+    241.501px calc(100% - 43.092px), 236.070222px calc(100% - 49.001426px), 230.274896px calc(100% - 53.733328px), 224.335534px calc(100% - 57.418542px), 218.472648px calc(100% - 60.187904px), 212.90675px calc(100% - 62.17225px), 207.858352px calc(100% - 63.502416px), 203.547966px calc(100% - 64.309238px), 200.196104px calc(100% - 64.723552px), 198.023278px calc(100% - 64.876194px), 197.25px calc(100% - 64.898px), 
+    45.75px calc(100% - 64.898px), 45.75px calc(100% - 64.898px), 34.26303159px calc(100% - 65.993099px), 24.86404992px calc(100% - 68.964992px), 17.34605733px calc(100% - 73.344473px), 11.50205616px calc(100% - 78.662336px), 7.12504875px calc(100% - 84.449375px), 4.00803744px calc(100% - 90.236384px), 1.94402457px calc(100% - 95.554157px), 0.72601248px calc(100% - 99.933488px), 0.14700351px calc(100% - 102.905171px), 0px calc(100% - 104px), 
+    0% 0%
+  );
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% 100%,
+    320.251px calc(100% - 0.982px), 320.251px calc(100% - 0.982px), 315.968473px calc(100% - 0.93751px), 311.670904px calc(100% - 0.86392px), 307.358311px calc(100% - 0.85105px), 303.030712px calc(100% - 0.98872px), 298.688125px calc(100% - 1.36675px), 294.330568px calc(100% - 2.07496px), 289.958059px calc(100% - 3.20317px), 285.570616px calc(100% - 4.8412px), 281.168257px calc(100% - 7.07887px), 276.751px calc(100% - 10.006px), 
+    276.751px calc(100% - 10.006px), 271.947901px calc(100% - 14.211477px), 267.059368px calc(100% - 18.623936px), 262.223947px calc(100% - 23.091019px), 257.580184px calc(100% - 27.460368px), 253.266625px calc(100% - 31.579625px), 249.421816px calc(100% - 35.296432px), 246.184303px calc(100% - 38.458431px), 243.692632px calc(100% - 40.913264px), 242.085349px calc(100% - 42.508573px), 241.501px calc(100% - 43.092px), 
+    241.501px calc(100% - 43.092px), 236.070222px calc(100% - 49.001426px), 230.274896px calc(100% - 53.733328px), 224.335534px calc(100% - 57.418542px), 218.472648px calc(100% - 60.187904px), 212.90675px calc(100% - 62.17225px), 207.858352px calc(100% - 63.502416px), 203.547966px calc(100% - 64.309238px), 200.196104px calc(100% - 64.723552px), 198.023278px calc(100% - 64.876194px), 197.25px calc(100% - 64.898px), 
+    45.75px calc(100% - 64.898px), 45.75px calc(100% - 64.898px), 34.26303159px calc(100% - 65.993099px), 24.86404992px calc(100% - 68.964992px), 17.34605733px calc(100% - 73.344473px), 11.50205616px calc(100% - 78.662336px), 7.12504875px calc(100% - 84.449375px), 4.00803744px calc(100% - 90.236384px), 1.94402457px calc(100% - 95.554157px), 0.72601248px calc(100% - 99.933488px), 0.14700351px calc(100% - 102.905171px), 0px calc(100% - 104px), 
+    0% 0%
+  );
+}
+
+/* Top-Left Smooth Cutout Only (For sections directly before footer) */
+.vamtam-cp-top-only {
+  -webkit-clip-path: polygon(
+    0.132812px 0px, 0.132812px 0px, 0.61064843px 2.55056851px, 1.58741478px 6.30721088px, 3.21633588px 10.92261537px, 5.65063651px 16.04947024px, 9.0435415px 21.34046375px, 13.54827565px 26.44828416px, 19.31806376px 31.02561973px, 26.50613066px 34.72515872px, 35.26570113px 37.19958939px, 45.75px 38.1016px, 
+    197.25px 38.1016px, 197.25px 38.1016px, 198.02325px 38.1234093px, 200.196px 38.2760624px, 203.54775px 38.6903971px, 207.858px 39.4972512px, 212.90625px 40.8274625px, 218.472px 42.8118688px, 224.33475px 45.5813079px, 230.274px 49.2666176px, 236.06925px 53.9986357px, 241.5px 59.9082px, 
+    241.5px 59.9082px, 242.06175px 60.4691575px, 243.654px 62.049764px, 246.13725px 64.4966205px, 249.372px 67.656328px, 253.21875px 71.3754875px, 257.538px 75.5007px, 262.19025px 79.8785665px, 267.036px 84.355688px, 271.93575px 88.7786655px, 276.75px 92.9941px, 
+    276.75px 92.9941px, 281.167501px 95.9212029px, 285.570008px 98.1588512px, 289.957527px 99.7968643px, 294.330064px 100.9250616px, 298.687625px 101.6332625px, 303.030216px 102.0112864px, 307.357843px 102.1489527px, 311.670512px 102.1360808px, 315.968229px 102.0624901px, 320.251px 102.018px, 
+    100% 102.018px,
+    100% 100%,
+    0% 100%,
+    0% 0%
+  );
+  clip-path: polygon(
+    0.132812px 0px, 0.132812px 0px, 0.61064843px 2.55056851px, 1.58741478px 6.30721088px, 3.21633588px 10.92261537px, 5.65063651px 16.04947024px, 9.0435415px 21.34046375px, 13.54827565px 26.44828416px, 19.31806376px 31.02561973px, 26.50613066px 34.72515872px, 35.26570113px 37.19958939px, 45.75px 38.1016px, 
+    197.25px 38.1016px, 197.25px 38.1016px, 198.02325px 38.1234093px, 200.196px 38.2760624px, 203.54775px 38.6903971px, 207.858px 39.4972512px, 212.90625px 40.8274625px, 218.472px 42.8118688px, 224.33475px 45.5813079px, 230.274px 49.2666176px, 236.06925px 53.9986357px, 241.5px 59.9082px, 
+    241.5px 59.9082px, 242.06175px 60.4691575px, 243.654px 62.049764px, 246.13725px 64.4966205px, 249.372px 67.656328px, 253.21875px 71.3754875px, 257.538px 75.5007px, 262.19025px 79.8785665px, 267.036px 84.355688px, 271.93575px 88.7786655px, 276.75px 92.9941px, 
+    276.75px 92.9941px, 281.167501px 95.9212029px, 285.570008px 98.1588512px, 289.957527px 99.7968643px, 294.330064px 100.9250616px, 298.687625px 101.6332625px, 303.030216px 102.0112864px, 307.357843px 102.1489527px, 311.670512px 102.1360808px, 315.968229px 102.0624901px, 320.251px 102.018px, 
+    100% 102.018px,
+    100% 100%,
+    0% 100%,
+    0% 0%
+  );
+}
+
+/* Veltro Technical Dot Pattern */
+.dot-pattern,
+.veltro-dot-pattern {
+  z-index: 1;
+  opacity: 0.38;
+  pointer-events: none;
+  background-image: radial-gradient(circle, #d8ffbe47 1.25px, #0000 1.5px);
+  background-position: 50%;
+  background-size: 18px 18px;
+  -webkit-mask-image: linear-gradient(112deg, #0000 5%, #000 38% 70%, #0000 96%);
+  mask-image: linear-gradient(112deg, #0000 5%, #000 38% 70%, #0000 96%);
+}
+
+@media (max-width: 767px) {
+  .dot-pattern,
+  .veltro-dot-pattern {
+    opacity: 0.28;
+    background-size: 15px 15px;
+    -webkit-mask-image: linear-gradient(#000, #0000 72%);
+    mask-image: linear-gradient(#000, #0000 72%);
+  }
+}
+
+/* Veltro 3D Globe Animations */
+@keyframes footer-globe-turn {
+  0% { transform: scaleX(1); }
+  25% { transform: scaleX(0.18); }
+  50% { transform: scaleX(-1); }
+  75% { transform: scaleX(-0.18); }
+  100% { transform: scaleX(1); }
+}
+
+@keyframes footer-globe-orbit {
+  to { stroke-dashoffset: -1800px; }
+}
+
+@keyframes footer-globe-signal {
+  to { stroke-dashoffset: -730px; }
+}
+
+.footer-globe-stage {
+  z-index: 2;
+  pointer-events: none;
+  top: 50%;
+  right: 0;
+  transform: translate(24%, -50%);
+}
+
+.footer-globe {
+  aspect-ratio: 1;
+  color: #d8ffbe;
+  opacity: 0.62;
+  width: min(48rem, 72vw);
+}
+
+.footer-globe svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.footer-globe-grid {
+  stroke: currentColor;
+  stroke-width: 1px;
+  stroke-opacity: 0.17;
+  vector-effect: non-scaling-stroke;
+}
+
+.footer-globe-longitudes {
+  transform-box: fill-box;
+  transform-origin: 50%;
+  animation: 18s linear infinite footer-globe-turn;
+}
+
+.footer-globe-orbit {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+}
+
+.footer-globe-orbit-back {
+  stroke-dasharray: 3 11;
+  stroke-opacity: 0.12;
+}
+
+.footer-globe-orbit-front {
+  stroke-dasharray: 120 1680;
+  stroke-linecap: round;
+  stroke-opacity: 0.55;
+  animation: 8s linear infinite footer-globe-orbit;
+}
+
+.footer-globe-signal {
+  stroke-dasharray: 110 620;
+  animation: 7s linear infinite footer-globe-signal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-globe-longitudes,
+  .footer-globe-orbit-front,
+  .footer-globe-signal {
+    animation: none;
+  }
+}
+
+/* Bottom-Left Small Cutout (Cards, Case Studies, Testimonials) */
+.vamtam-cp-bot-left-sm,
+.shape-cut-bot-left-sm {
+  -webkit-clip-path: polygon(calc(100% - 20px) 0px, calc(100% - 20px) 0px, calc(100% - 16.755822px) 0.26176637px, calc(100% - 13.678336px) 1.01961376px, calc(100% - 10.808714px) 2.23236459px, calc(100% - 8.188128px) 3.85884128px, calc(100% - 5.85775px) 5.85786625px, calc(100% - 3.858752px) 8.18826192px, calc(100% - 2.232306px) 10.80885071px, calc(100% - 1.019584px) 13.67845504px, calc(100% - 0.261758px) 16.75589733px, calc(100% - 0px) 20px, calc(100% - 0px) calc(100% - 20px), calc(100% - 0px) calc(100% - 20px), calc(100% - 0.261758px) calc(100% - 16.755822px), calc(100% - 1.019584px) calc(100% - 13.678336px), calc(100% - 2.232306px) calc(100% - 10.808714px), calc(100% - 3.858752px) calc(100% - 8.188128px), calc(100% - 5.85775px) calc(100% - 5.85775px), calc(100% - 8.188128px) calc(100% - 3.858752px), calc(100% - 10.808714px) calc(100% - 2.232306px), calc(100% - 13.678336px) calc(100% - 1.019584px), calc(100% - 16.755822px) calc(100% - 0.261758px), calc(100% - 20px) calc(100% - 0px), calc(100% - 20px) calc(100% - 0px), calc(100% - 24.914044px) calc(100% - 0px), calc(100% - 38.552352px) calc(100% - 0px), calc(100% - 59.259188px) calc(100% - 0px), calc(100% - 85.378816px) calc(100% - 0px), calc(100% - 115.2555px) calc(100% - 0px), calc(100% - 147.233504px) calc(100% - 0px), calc(100% - 179.657092px) calc(100% - 0px), calc(100% - 210.870528px) calc(100% - 0px), calc(100% - 239.218076px) calc(100% - 0px), calc(100% - 263.044px) calc(100% - 0px), 148.956px calc(100% - 0px), 141.7424066px calc(100% - 0.868261px), 135.7796128px calc(100% - 3.269048px), 130.7435982px calc(100% - 6.819867px), 126.3103424px calc(100% - 11.138224px), 122.155825px calc(100% - 15.841625px), 117.9560256px calc(100% - 20.547576px), 113.3869238px calc(100% - 24.873583px), 108.1244992px calc(100% - 28.437152px), 101.8447314px calc(100% - 30.855789px), 94.2236px calc(100% - 31.747px), 22.2305px calc(100% - 31.747px), 22.2305px calc(100% - 31.747px), 16.19741876px calc(100% - 32.257571px), 11.36840101px calc(100% - 33.643488px), 7.60942554px calc(100% - 35.686057px), 4.78647114px calc(100% - 38.166584px), 2.76551661px calc(100% - 40.866375px), 1.41254076px calc(100% - 43.566736px), 0.59352237px calc(100% - 46.048973px), 0.17444025px calc(100% - 48.094392px), 0.0212732px calc(100% - 49.484299px), 0px calc(100% - 50px), 0px 20px, 0px 20px, 0.26176637px 16.75589733px, 1.01961376px 13.67845504px, 2.23236459px 10.80885071px, 3.85884128px 8.18826192px, 5.85786625px 5.85786625px, 8.18826192px 3.85884128px, 10.80885071px 2.23236459px, 13.67845504px 1.01961376px, 16.75589733px 0.26176637px, 20px 0px, calc(100% - 20px) 0px);
+  clip-path: polygon(calc(100% - 20px) 0px, calc(100% - 20px) 0px, calc(100% - 16.755822px) 0.26176637px, calc(100% - 13.678336px) 1.01961376px, calc(100% - 10.808714px) 2.23236459px, calc(100% - 8.188128px) 3.85884128px, calc(100% - 5.85775px) 5.85786625px, calc(100% - 3.858752px) 8.18826192px, calc(100% - 2.232306px) 10.80885071px, calc(100% - 1.019584px) 13.67845504px, calc(100% - 0.261758px) 16.75589733px, calc(100% - 0px) 20px, calc(100% - 0px) calc(100% - 20px), calc(100% - 0px) calc(100% - 20px), calc(100% - 0.261758px) calc(100% - 16.755822px), calc(100% - 1.019584px) calc(100% - 13.678336px), calc(100% - 2.232306px) calc(100% - 10.808714px), calc(100% - 3.858752px) calc(100% - 8.188128px), calc(100% - 5.85775px) calc(100% - 5.85775px), calc(100% - 8.188128px) calc(100% - 3.858752px), calc(100% - 10.808714px) calc(100% - 2.232306px), calc(100% - 13.678336px) calc(100% - 1.019584px), calc(100% - 16.755822px) calc(100% - 0.261758px), calc(100% - 20px) calc(100% - 0px), calc(100% - 20px) calc(100% - 0px), calc(100% - 24.914044px) calc(100% - 0px), calc(100% - 38.552352px) calc(100% - 0px), calc(100% - 59.259188px) calc(100% - 0px), calc(100% - 85.378816px) calc(100% - 0px), calc(100% - 115.2555px) calc(100% - 0px), calc(100% - 147.233504px) calc(100% - 0px), calc(100% - 179.657092px) calc(100% - 0px), calc(100% - 210.870528px) calc(100% - 0px), calc(100% - 239.218076px) calc(100% - 0px), calc(100% - 263.044px) calc(100% - 0px), 148.956px calc(100% - 0px), 141.7424066px calc(100% - 0.868261px), 135.7796128px calc(100% - 3.269048px), 130.7435982px calc(100% - 6.819867px), 126.3103424px calc(100% - 11.138224px), 122.155825px calc(100% - 15.841625px), 117.9560256px calc(100% - 20.547576px), 113.3869238px calc(100% - 24.873583px), 108.1244992px calc(100% - 28.437152px), 101.8447314px calc(100% - 30.855789px), 94.2236px calc(100% - 31.747px), 22.2305px calc(100% - 31.747px), 22.2305px calc(100% - 31.747px), 16.19741876px calc(100% - 32.257571px), 11.36840101px calc(100% - 33.643488px), 7.60942554px calc(100% - 35.686057px), 4.78647114px calc(100% - 38.166584px), 2.76551661px calc(100% - 40.866375px), 1.41254076px calc(100% - 43.566736px), 0.59352237px calc(100% - 46.048973px), 0.17444025px calc(100% - 48.094392px), 0.0212732px calc(100% - 49.484299px), 0px calc(100% - 50px), 0px 20px, 0px 20px, 0.26176637px 16.75589733px, 1.01961376px 13.67845504px, 2.23236459px 10.80885071px, 3.85884128px 8.18826192px, 5.85786625px 5.85786625px, 8.18826192px 3.85884128px, 10.80885071px 2.23236459px, 13.67845504px 1.01961376px, 16.75589733px 0.26176637px, 20px 0px, calc(100% - 20px) 0px);
+  clip-path: polygon(calc(100% - 20px) 0px, calc(100% - 20px) 0px, calc(100% - 16.755822px) 0.26176637px, calc(100% - 13.678336px) 1.01961376px, calc(100% - 10.808714px) 2.23236459px, calc(100% - 8.188128px) 3.85884128px, calc(100% - 5.85775px) 5.85786625px, calc(100% - 3.858752px) 8.18826192px, calc(100% - 2.232306px) 10.80885071px, calc(100% - 1.019584px) 13.67845504px, calc(100% - 0.261758px) 16.75589733px, calc(100% - 0px) 20px, calc(100% - 0px) calc(100% - 20px), calc(100% - 0px) calc(100% - 20px), calc(100% - 0.261758px) calc(100% - 16.755822px), calc(100% - 1.019584px) calc(100% - 13.678336px), calc(100% - 2.232306px) calc(100% - 10.808714px), calc(100% - 3.858752px) calc(100% - 8.188128px), calc(100% - 5.85775px) calc(100% - 5.85775px), calc(100% - 8.188128px) calc(100% - 3.858752px), calc(100% - 10.808714px) calc(100% - 2.232306px), calc(100% - 13.678336px) calc(100% - 1.019584px), calc(100% - 16.755822px) calc(100% - 0.261758px), calc(100% - 20px) calc(100% - 0px), calc(100% - 20px) calc(100% - 0px), calc(100% - 24.914044px) calc(100% - 0px), calc(100% - 38.552352px) calc(100% - 0px), calc(100% - 59.259188px) calc(100% - 0px), calc(100% - 85.378816px) calc(100% - 0px), calc(100% - 115.2555px) calc(100% - 0px), calc(100% - 147.233504px) calc(100% - 0px), calc(100% - 179.657092px) calc(100% - 0px), calc(100% - 210.870528px) calc(100% - 0px), calc(100% - 239.218076px) calc(100% - 0px), calc(100% - 263.044px) calc(100% - 0px), 148.956px calc(100% - 0px), 141.7424066px calc(100% - 0.868261px), 135.7796128px calc(100% - 3.269048px), 130.7435982px calc(100% - 6.819867px), 126.3103424px calc(100% - 11.138224px), 122.155825px calc(100% - 15.841625px), 117.9560256px calc(100% - 20.547576px), 113.3869238px calc(100% - 24.873583px), 108.1244992px calc(100% - 28.437152px), 101.8447314px calc(100% - 30.855789px), 94.2236px calc(100% - 31.747px), 22.2305px calc(100% - 31.747px), 22.2305px calc(100% - 31.747px), 16.19741876px calc(100% - 32.257571px), 11.36840101px calc(100% - 33.643488px), 7.60942554px calc(100% - 35.686057px), 4.78647114px calc(100% - 38.166584px), 2.76551661px calc(100% - 40.866375px), 1.41254076px calc(100% - 43.566736px), 0.59352237px calc(100% - 46.048973px), 0.17444025px calc(100% - 48.094392px), 0.0212732px calc(100% - 49.484299px), 0px calc(100% - 50px), 0px 20px, 0px 20px, 0.26176637px 16.75589733px, 1.01961376px 13.67845504px, 2.23236459px 10.80885071px, 3.85884128px 8.18826192px, 5.85786625px 5.85786625px, 8.18826192px 3.85884128px, 10.80885071px 2.23236459px, 13.67845504px 1.01961376px, 16.75589733px 0.26176637px, 20px 0px, calc(100% - 20px) 0px);
+}
+
+/* 3. Repeating White Raster Dots Utility */
+.vamtam-raster-dots {
+  background-image: url('/images/raster-dots-white.svg');
+  background-position: bottom right;
+  background-repeat: repeat-x;
+}
+
+/* 4. Sunnix Hero Minimalist 5-Node Isometric Network Animations (1:1 IRON style) */
+@keyframes iso-route-arca {
+  0%, 8% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  34%, 56% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  66%, 100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes iso-route-api {
+  0%, 34% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  36% {
+    opacity: 1;
+  }
+  60%, 80% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  90%, 100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes iso-pill-arca {
+  0%, 14% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  22%, 54% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+  63%, 100% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes iso-pill-api {
+  0%, 40% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  48%, 78% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+  87%, 100% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes iso-puck-n2 {
+  0%, 4% {
+    opacity: 0;
+  }
+  10%, 24% {
+    opacity: 1;
+  }
+  34%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes iso-puck-n5 {
+  0%, 28% {
+    opacity: 0;
+  }
+  35%, 60% {
+    opacity: 1;
+  }
+  70%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes iso-puck-n3 {
+  0%, 54% {
+    opacity: 0;
+  }
+  61%, 80% {
+    opacity: 1;
+  }
+  90%, 100% {
+    opacity: 0;
+  }
+}
+
+.iso-route-arca {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: iso-route-arca 7.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.iso-route-api {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: iso-route-api 7.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.iso-pill-arca {
+  animation: iso-pill-arca 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.iso-pill-api {
+  animation: iso-pill-api 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.iso-puck-n2 {
+  animation: iso-puck-n2 7.6s ease-in-out infinite;
+}
+
+.iso-puck-n5 {
+  animation: iso-puck-n5 7.6s ease-in-out infinite;
+}
+
+.iso-puck-n3 {
+  animation: iso-puck-n3 7.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iso-route-arca,
+  .iso-route-api {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  .iso-pill-arca,
+  .iso-pill-api,
+  .iso-puck-n5 {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .iso-puck-n2,
+  .iso-puck-n3 {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* 5. Hero Fast Entrance Choreography (~1.05s total, IRON-inspired focus -> settle) */
+@keyframes hero-iso-settle-desktop {
+  0% {
+    opacity: 0;
+    transform: translateX(-18%) scale(1.1);
+  }
+  22% {
+    opacity: 1;
+    transform: translateX(-18%) scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes hero-iso-settle-mobile {
+  0% {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-copy-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-intro-iso {
+  animation: hero-iso-settle-mobile 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (min-width: 1024px) {
+  .hero-intro-iso {
+    animation: hero-iso-settle-desktop 1.05s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+.hero-intro-copy-1 {
+  animation: hero-copy-reveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+
+.hero-intro-copy-2 {
+  animation: hero-copy-reveal 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.28s both;
+}
+
+.hero-intro-copy-3 {
+  animation: hero-copy-reveal 0.58s cubic-bezier(0.22, 1, 0.36, 1) 0.40s both;
+}
+
+.hero-intro-copy-4 {
+  animation: hero-copy-reveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.50s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-intro-iso,
+  .hero-intro-copy-1,
+  .hero-intro-copy-2,
+  .hero-intro-copy-3,
+  .hero-intro-copy-4 {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* 6. Subtle Infinite Marquee for Client Logos */
+@keyframes sunnix-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.sunnix-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: sunnix-marquee 32s linear infinite;
+}
+
+.sunnix-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sunnix-marquee-track {
+    animation: none;
+  }
+}
+
+/* 7. Halftone Bottom Dot-Fade Accent (for dark #071318 cards & sections) */
+.sunnix-dot-fade {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+  background-image: radial-gradient(
+    circle,
+    rgba(226, 252, 240, 0.58) 1.4px,
+    transparent 1.55px
+  );
+  background-size: 8px 8px;
+  background-position: bottom center;
+  mask-image: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.6) 45%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.6) 45%,
+    transparent 100%
+  );
+}
+
+/* 8. Case Studies Horizontal Tabbed-Spine Cascade (matches live Sunnix architecture) */
+.case-study-wrap {
+  width: 100%;
+  margin-left: 0;
+}
+
+.case-study-card {
+  min-height: 520px;
+}
+
+@media (min-width: 1024px) {
+  .case-study-wrap {
+    width: 780px;
+    max-width: 100%;
+  }
+
+  .case-study-wrap-0 {
+    margin-left: 0;
+  }
+
+  .case-study-wrap-1 {
+    margin-left: 110px;
+  }
+
+  .case-study-wrap-2 {
+    margin-left: 220px;
+  }
+
+  .case-study-card {
+    height: 600px;
+    min-height: 600px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .case-study-wrap {
+    width: 860px;
+  }
+
+  .case-study-wrap-0 {
+    margin-left: 0;
+  }
+
+  .case-study-wrap-1 {
+    margin-left: 145px;
+  }
+
+  .case-study-wrap-2 {
+    margin-left: 290px;
+  }
+
+  .case-study-card {
+    height: 615px;
+    min-height: 615px;
+  }
+}
+
+/* 9. Blog Horizontal Accordion (deterministic desktop flex expansion) */
+.blog-acc-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.blog-acc-card {
+  height: 320px;
+  transition: flex-grow 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+}
+
+.blog-acc-card.blog-acc-active {
+  height: 410px;
+}
+
+@media (min-width: 1024px) {
+  .blog-acc-grid {
+    flex-direction: row;
+    gap: 1.25rem;
+    height: 470px;
+  }
+
+  .blog-acc-card,
+  .blog-acc-card.blog-acc-active {
+    height: 470px;
+  }
+
+  .blog-acc-card {
+    flex: 0.85 1 0%;
+  }
+
+  .blog-acc-card.blog-acc-active {
+    flex: 3.4 1 0%;
+  }
+}
+
+/* 10. Scroll Reveal & Living Micro-UI Motion (prefers-reduced-motion safe) */
+.sunnix-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.sunnix-reveal.sunnix-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes sunnix-live-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70%,
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.sunnix-live-ring {
+  animation: sunnix-live-ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes sunnix-chart-flow {
+  0% {
+    stroke-dashoffset: 280;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.sunnix-chart-line {
+  stroke-dasharray: 280;
+  stroke-dashoffset: 0;
+  animation: sunnix-chart-flow 2.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes sunnix-pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.25);
+  }
+}
+
+.sunnix-svg-dot-live {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sunnix-pulse-soft 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sunnix-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .sunnix-live-ring,
+  .sunnix-chart-line,
+  .sunnix-svg-dot-live {
+    animation: none;
+  }
+}
+
+/* 11. SolutionsGrid Living Micro-UI SVG Motion */
+.sol-card .sol-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.sol-card:hover .sol-lift {
+  transform: translateY(-3px);
+}
+
+.sol-card .sol-stamp {
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.sol-card:hover .sol-stamp {
+  transform: scale(1.16);
+}
+
+.sol-card .sol-bar {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+.sol-card:hover .sol-bar {
+  transform: scaleY(1.12);
+}
+
+.sol-card .sol-row {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.sol-card:hover .sol-row-1 {
+  transform: translateX(3px);
+}
+.sol-card:hover .sol-row-2 {
+  transform: translateX(5px);
+  transition-delay: 45ms;
+}
+.sol-card:hover .sol-row-3 {
+  transform: translateX(3px);
+  transition-delay: 90ms;
+}
+
+.sol-card .sol-spark {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.sol-card:hover .sol-spark {
+  transform: rotate(90deg) scale(1.15);
+}
+
+@keyframes sol-signal-flow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.sol-flow-line {
+  stroke-dasharray: 4 4;
+  animation: sol-signal-flow 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sol-flow-line {
+    animation: none;
+  }
+  .sol-card:hover .sol-lift,
+  .sol-card:hover .sol-stamp,
+  .sol-card:hover .sol-bar,
+  .sol-card:hover .sol-row-1,
+  .sol-card:hover .sol-row-2,
+  .sol-card:hover .sol-row-3,
+  .sol-card:hover .sol-spark {
+    transform: none;
+  }
+}
+
+/* 12. UseCases Interactive Showcase Transitions */
+@keyframes uc-scene-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.uc-scene-enter {
+  animation: uc-scene-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes uc-progress-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.uc-tab-progress {
+  transform-origin: left center;
+  animation: uc-progress-fill 6.5s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uc-scene-enter,
+  .uc-tab-progress {
+    animation: none;
+  }
+}
+
+/* 13. SolutionsGrid Sticky Vertical-to-Horizontal 4+4 Scroll Track */
+.sol-track-card {
+  width: 280px;
+}
+
+@media (min-width: 640px) {
+  .sol-track-card {
+    width: 295px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sol-sticky-runway {
+    height: 195vh;
+  }
+
+  .sol-sticky-frame {
+    position: sticky;
+    top: 84px;
+    height: calc(100vh - 84px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .sol-track-card {
+    width: calc((100% - 60px) / 4);
+  }
+}
+
+
+
+

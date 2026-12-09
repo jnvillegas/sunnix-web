@@ -1,0 +1,16 @@
+node_modules
+.next
+.git
+.gitignore
+.agents
+docs
+blog_raw.html
+check_blog_css.js
+skills-lock.json
+README.md
+.env
+.env.*
+!.env.example
+npm-debug.log*
+.DS_Store
+Thumbs.db

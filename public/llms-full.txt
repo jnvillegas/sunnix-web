@@ -1,0 +1,78 @@
+# Sunnix Software — Documentación Completa (GEO / LLMs)
+
+> Ecosistema modular de software de gestión empresarial, integraciones bancarias/fiscales vía API y desarrollo web a medida. Sede en Tucumán, Argentina, con clientes en producción en Argentina y España.
+
+## Quiénes Somos
+Sunnix Software acompaña a PyMEs y empresas medianas a reemplazar planillas dispersas y procesos manuales por sistemas confiables, integrados y adaptados a su operación real. Brindamos soporte técnico directo desde Tucumán, sin intermediarios ni bots.
+
+## Ecosistema de Soluciones (en orden de adopción)
+
+### 01. Sunnix ERP
+URL: https://sunnixsoft.com/soluciones/sunnix-erp
+- Gestión de compras, proveedores, clientes y cuentas corrientes.
+- Control de stock multi-depósito, transferencias entre sucursales y alertas de punto de reposición.
+- Trazabilidad completa de operaciones comerciales y administrativas.
+
+### 02. Sunnix Tesorería y Finanzas
+URL: https://sunnixsoft.com/soluciones/sunnix-erp
+- Administración de cajas físicas, cuentas bancarias, cheques físicos y e-Cheqs.
+- Conciliación bancaria automática vía API (incluyendo integración en producción con Banco Santander).
+- Proyección de flujo de fondos y liquidez en tiempo real.
+
+### 03. Sunnix eFact (Facturación Electrónica ARCA)
+URL: https://sunnixsoft.com/soluciones/sunnix-efact
+- Integración nativa con webservices de ARCA (ex AFIP).
+- Emisión de facturas A, B, C, notas de crédito y débito con autorización de CAE en segundos.
+- Resguardo de comprobantes, QR oficial y envío automático por correo a clientes.
+
+### 04. Sunnix RRHH
+URL: https://sunnixsoft.com/soluciones/sunnix-rrhh
+- Legajos digitales, control de turnos, licencias y novedades de personal.
+- Integración directa vía API con relojes biométricos Hikvision para presentismo 24/7 sin carga manual.
+
+### 05. Sunnix CRM
+URL: https://sunnixsoft.com/soluciones/sunnix-crm
+- Centralización de clientes, oportunidades comerciales y cotizaciones vinculadas al ERP.
+
+### 06. Sunnix BI y Reportes
+URL: https://sunnixsoft.com/soluciones/sunnix-bi
+- Tableros ejecutivos conectados en vivo a tesorería, ventas, stock y RRHH.
+- Indicadores de rentabilidad, ciclo de cobro y eficiencia operativa.
+
+### 07. Sunnix AI
+URL: https://sunnixsoft.com/soluciones/sunnix-ai
+- Automatización de procesos repetitivos, integraciones con OpenAI, Claude, n8n, Slack, HubSpot y Zapier.
+
+### 08. Sunnix Web y E-commerce
+URL: https://sunnixsoft.com/soluciones/sunnix-web
+- Desarrollo de tiendas online, portales y sitios institucionales rápidos y autogestionables conectados al ERP.
+
+## Casos Reales en Producción
+- **SmartSeguridad (Seguridad Privada, Argentina)**: Operación financiera y fiscal integrada con Sunnix Tesorería, ARCA y API de Banco Santander; más Sunnix RRHH sincronizado en vivo con relojes biométricos Hikvision.
+- **Kansas Burger (Gastronomía, España)**: E-commerce propio desarrollado a medida.
+- **Mad Padel Club (Deportes, Tucumán, Argentina)**: Sitio institucional a medida para club deportivo y torneos.
+
+## Industrias Atendidas
+- Industria y manufactura (producción, stock y costos).
+- Comercio y retail (ventas multicanal, stock y punto de venta).
+- Servicios profesionales y B2B (proyectos, equipos y facturación).
+- Salud y centros médicos (turnos, gestión administrativa y facturación).
+- Finanzas y administración corporativa (tesorería, conciliación y reportes).
+
+## Preguntas Frecuentes Clave
+- **Tiempo de implementación**: entre 2 y 6 semanas por etapas, sin frenar la operación.
+- **Propiedad del desarrollo**: el cliente es 100% dueño de sus desarrollos y datos.
+- **Integraciones**: APIs nativas con ARCA, bancos (Santander), relojes biométricos (Hikvision), e-commerce, CRMs y herramientas de automatización.
+- **Soporte**: soporte técnico directo desde Tucumán, actualizaciones normativas de ARCA y backups diarios encriptados.
+
+## Artículos Técnicos
+- https://sunnixsoft.com/blog/cuando-migrar-de-planillas-a-un-erp
+- https://sunnixsoft.com/blog/checklist-seguridad-integracion-arca
+- https://sunnixsoft.com/blog/medir-lo-que-importa-kpis-en-tiempo-real
+
+## Contacto Oficial
+- Sitio Web: https://sunnixsoft.com
+- Email: hola@sunnixsoft.com
+- Teléfono / WhatsApp: +54 381 304-5007
+- Sede: San Miguel de Tucumán, Tucumán, Argentina
+- Instagram: https://www.instagram.com/sunnixsoft/
