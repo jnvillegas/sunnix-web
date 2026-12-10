@@ -228,6 +228,17 @@ body {
   );
 }
 
+@media (max-width: 639px) {
+  .vamtam-cp-top-bot-left,
+  .shape-cut-top-bot-left,
+  .shape-cut-bot-left,
+  .vamtam-hero-bottom-cut,
+  .vamtam-cp-top-only {
+    -webkit-clip-path: none;
+    clip-path: none;
+  }
+}
+
 /* Veltro Technical Dot Pattern */
 .dot-pattern,
 .veltro-dot-pattern {
@@ -700,13 +711,13 @@ body {
 }
 
 .blog-acc-card {
-  height: 320px;
+  height: 360px;
   transition: flex-grow 0.52s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.35s ease;
 }
 
 .blog-acc-card.blog-acc-active {
-  height: 410px;
+  height: 390px;
 }
 
 @media (min-width: 1024px) {

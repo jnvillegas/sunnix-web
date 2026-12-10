@@ -202,7 +202,7 @@ export const CaseStudies: React.FC = () => {
           {caseStudies.map((cs, idx) => (
             <React.Fragment key={cs.id}>
               <div
-                className={`sticky case-study-wrap case-study-wrap-${idx} transition-transform duration-300`}
+                className={`lg:sticky case-study-wrap case-study-wrap-${idx} transition-transform duration-300`}
                 style={{ top: 96, zIndex: cs.zIndex }}
               >
                 <div
@@ -374,11 +374,11 @@ export const CaseStudies: React.FC = () => {
                 </div>
               </div>
 
-              {/* Scroll travel spacer so each card glides cleanly into the tabbed stack */}
+              {/* Scroll travel spacer (desktop sticky glide; clean compact gap on mobile) */}
               {idx < caseStudies.length - 1 ? (
-                <div className="h-[26vh]" aria-hidden="true" />
+                <div className="h-5 lg:h-[26vh]" aria-hidden="true" />
               ) : (
-                <div className="h-[10vh]" aria-hidden="true" />
+                <div className="h-2 lg:h-[10vh]" aria-hidden="true" />
               )}
             </React.Fragment>
           ))}

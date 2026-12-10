@@ -41,7 +41,7 @@ export const AboutSection: React.FC = () => {
           <Reveal className="lg:col-span-6 relative">
             <div className="relative grid grid-cols-12 gap-4 sm:gap-6 items-start">
               {/* Top Photo: Warm Editorial Team Collaboration */}
-              <div className="col-span-10 sm:col-span-9 relative h-[280px] sm:h-[340px] rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgba(7,19,24,0.06)] border border-stone-200/80 bg-stone-100">
+              <div className="col-span-12 sm:col-span-9 relative h-[260px] sm:h-[340px] rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgba(7,19,24,0.06)] border border-stone-200/80 bg-stone-100">
                 <Image
                   src="/images/about/about-team-1.jpg"
                   alt="Equipo de ingeniería de Sunnix trabajando en soluciones de gestión"
@@ -53,7 +53,7 @@ export const AboutSection: React.FC = () => {
               </div>
 
               {/* Refined Obsidian Floating Badge matching Sunnix design system */}
-              <div className="absolute top-24 sm:top-28 right-0 sm:right-4 z-20 bg-[#071318] text-white rounded-2xl p-4 sm:p-5 shadow-[0_16px_36px_rgba(7,19,24,0.22)] border border-[#16303B] max-w-[185px] sm:max-w-[205px]">
+              <div className="col-span-12 sm:col-span-auto relative sm:absolute sm:top-28 sm:right-4 z-20 bg-[#071318] text-white rounded-2xl p-4 sm:p-5 shadow-[0_16px_36px_rgba(7,19,24,0.22)] border border-[#16303B] sm:max-w-[205px]">
                 <div className="flex items-center gap-2 mb-2">
                   <div className="w-7 h-7 rounded-lg bg-[#1E7B75]/20 border border-[#1E7B75]/35 flex items-center justify-center text-emerald-400 shrink-0">
                     <ShieldCheck className="w-4 h-4 stroke-[1.8]" />
@@ -72,7 +72,7 @@ export const AboutSection: React.FC = () => {
               </div>
 
               {/* Bottom Photo: Foreground Card with Sunnix Signature Bottom-Left Cutout */}
-              <div className="col-span-10 sm:col-span-9 col-start-3 sm:col-start-4 -mt-16 sm:-mt-20 relative z-10 drop-shadow-[0_16px_32px_rgba(15,23,42,0.10)]">
+              <div className="col-span-12 sm:col-span-9 sm:col-start-4 sm:-mt-20 relative z-10 drop-shadow-[0_16px_32px_rgba(15,23,42,0.10)]">
                 <div className="bg-[#F7F6F2] p-1.5 vamtam-cp-bot-left-sm">
                   <div className="relative h-[240px] sm:h-[300px] overflow-hidden vamtam-cp-bot-left-sm bg-stone-100">
                     <Image

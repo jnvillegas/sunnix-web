@@ -80,7 +80,7 @@ export const ContactSection: React.FC = () => {
   return (
     <section
       id="contacto"
-      className="relative bg-[#071318] text-white -mt-16 pt-32 pb-32 px-4 sm:px-6 lg:px-8 vamtam-cp-top-bot-left overflow-hidden z-10"
+      className="relative bg-[#071318] text-white mt-0 sm:-mt-16 py-16 sm:pt-32 sm:pb-32 px-4 sm:px-6 lg:px-8 vamtam-cp-top-bot-left overflow-hidden z-10"
     >
       {/* Architectural radial glow */}
       <div

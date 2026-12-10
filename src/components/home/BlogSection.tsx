@@ -12,7 +12,7 @@ export const BlogSection: React.FC = () => {
     <section
       id="blog"
       aria-labelledby="blog-heading"
-      className="relative z-10 bg-[#ECEFF3] vamtam-cp-top-only -mt-24 sm:-mt-26 pt-32 sm:pt-40 pb-20 sm:pb-28 px-4 sm:px-6 lg:px-8"
+      className="relative z-10 bg-[#ECEFF3] vamtam-cp-top-only mt-0 sm:-mt-26 py-16 sm:pt-40 sm:pb-28 px-4 sm:px-6 lg:px-8"
     >
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}

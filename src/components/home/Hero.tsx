@@ -16,7 +16,7 @@ export const Hero: React.FC = () => {
   }, []);
 
   return (
-    <section className="relative pt-32 pb-28 sm:pt-40 sm:pb-36 md:pt-44 md:pb-40 overflow-hidden isolate bg-gradient-to-br from-[#EDF6F5] via-[#F2F9F8] to-[#E6F4F6] vamtam-hero-bottom-cut z-10">
+    <section className="relative pt-24 pb-16 sm:pt-40 sm:pb-36 md:pt-44 md:pb-40 overflow-hidden isolate bg-gradient-to-br from-[#EDF6F5] via-[#F2F9F8] to-[#E6F4F6] vamtam-hero-bottom-cut z-10">
       {/* Subtle Light SaaS Mint & Ice-Blue Atmospheric Wash (Zero heavy video) */}
       <div
         className="absolute inset-0 -z-10 pointer-events-none"
@@ -28,7 +28,7 @@ export const Hero: React.FC = () => {
 
       {/* Repeating White Raster Dots along the baseline starting immediately after the 320px S-curve */}
       <div
-        className="absolute bottom-0 right-0 h-[48px] pointer-events-none z-10 opacity-80"
+        className="hidden sm:block absolute bottom-0 right-0 h-[48px] pointer-events-none z-10 opacity-80"
         style={{
           left: "320px",
           backgroundImage: "url('/images/raster-dots-white.svg')",

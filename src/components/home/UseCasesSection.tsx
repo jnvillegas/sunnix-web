@@ -525,7 +525,7 @@ export const UseCasesSection: React.FC = () => {
   return (
     <section
       id="casos-de-uso"
-      className="relative bg-gradient-to-br from-[#EDF6F5] via-[#F2F9F8] to-[#E6F4F6] -mt-12 pt-32 pb-36 px-4 sm:px-6 lg:px-8 vamtam-cp-top-bot-left overflow-hidden z-10"
+      className="relative bg-gradient-to-br from-[#EDF6F5] via-[#F2F9F8] to-[#E6F4F6] mt-0 sm:-mt-12 py-16 sm:pt-32 sm:pb-36 px-4 sm:px-6 lg:px-8 vamtam-cp-top-bot-left overflow-hidden z-10"
     >
       {/* Subtle architectural dot pattern harmonizing with Hero */}
       <div

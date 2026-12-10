@@ -74,7 +74,7 @@ export const IndustriesSection: React.FC = () => {
   return (
     <section
       id="industrias"
-      className="relative bg-[#071318] text-white -mt-16 pt-36 pb-36 px-4 sm:px-6 lg:px-8 vamtam-cp-top-bot-left overflow-hidden z-10"
+      className="relative bg-[#071318] text-white mt-0 sm:-mt-16 py-16 sm:pt-36 sm:pb-36 px-4 sm:px-6 lg:px-8 vamtam-cp-top-bot-left overflow-hidden z-10"
     >
       <div
         className="sunnix-dot-fade opacity-80"

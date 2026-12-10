@@ -27,10 +27,14 @@ export const ClientLogos: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Architectural Static Logo Grid (Linear / Vercel style) */}
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 border-y border-slate-200/75 divide-y sm:divide-y-0 divide-x divide-slate-200/75">
-          {integrationBrands.map((brand) => (
+          {integrationBrands.map((brand, idx) => (
             <div
               key={brand.name}
-              className="group relative h-[88px] sm:h-[96px] flex items-center justify-center px-4 bg-white hover:bg-[#F4FAF9] transition-colors duration-200 overflow-hidden"
+              className={`group relative h-[84px] sm:h-[96px] flex items-center justify-center px-4 bg-white hover:bg-[#F4FAF9] transition-colors duration-200 overflow-hidden ${
+                idx === integrationBrands.length - 1
+                  ? "col-span-2 sm:col-span-1 border-l-0 sm:border-l"
+                  : ""
+              }`}
             >
               {/* Logo centered dead-center at rest, glides subtly upward on hover */}
               <div className="transition-transform duration-200 ease-out group-hover:-translate-y-2.5">
